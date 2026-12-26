@@ -1,0 +1,34 @@
+{
+  "experiment": "MENA-150 training-image addition",
+  "source": {
+    "name": "MENA-150",
+    "record": "https://doi.org/10.5281/zenodo.10646737",
+    "license": "CC BY 4.0",
+    "source_split": "training"
+  },
+  "additional_images": 48,
+  "duplicate_images_excluded": 0,
+  "images_by_class": {
+    "omani_harees": 13,
+    "omani_majboos": 15,
+    "omani_halwa": 20
+  },
+  "evaluation": {
+    "validation_test_splits_unchanged": true,
+    "baseline": {
+      "validation_accuracy_percent": 85.15,
+      "validation_macro_accuracy_percent": 85.14,
+      "test_accuracy_percent": 79.9,
+      "test_macro_accuracy_percent": 75.8
+    },
+    "with_additional_images": {
+      "selected_class_weighting": "none",
+      "selected_epoch": 34,
+      "validation_accuracy_percent": 85.15,
+      "validation_macro_accuracy_percent": 83.26,
+      "test_accuracy_percent": 78.9,
+      "test_macro_accuracy_percent": 72.1
+    }
+  },
+  "decision": "Keep the original model as default; the additional images did not improve validation or test macro accuracy."
+}

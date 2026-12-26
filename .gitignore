@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+dataset/
+dataset_candidates/
+dataset_combined/
+dataset_combined_raw/
+dataset_curated/
+dataset_macro/
+dataset_external_train/
+dataset_external_preview/

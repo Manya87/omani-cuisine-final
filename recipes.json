@@ -1,0 +1,673 @@
+{
+  "vegetable_majboos": {
+    "name": "Vegetable Majboos",
+    "category": "Vegetarian",
+    "ingredients": [
+      "rice",
+      "carrot",
+      "peas",
+      "onion",
+      "tomato",
+      "dried lime",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chickpea_majboos": {
+    "name": "Chickpea Majboos",
+    "category": "Vegetarian",
+    "ingredients": [
+      "rice",
+      "chickpeas",
+      "onion",
+      "tomato",
+      "cardamom",
+      "dried lime"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "mushroom_majboos": {
+    "name": "Mushroom Majboos",
+    "category": "Vegetarian",
+    "ingredients": [
+      "rice",
+      "mushrooms",
+      "onion",
+      "cardamom",
+      "dried lime"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lentil_soup": {
+    "name": "Lentil Soup",
+    "category": "Vegetarian",
+    "ingredients": [
+      "red lentils",
+      "onion",
+      "garlic",
+      "cumin",
+      "lemon"
+    ],
+    "note": "Broad dish class; recipes vary and images are not necessarily an Omani Shorbat Adas."
+  },
+  "chickpea_soup": {
+    "name": "Chickpea Soup",
+    "category": "Vegetarian",
+    "ingredients": [
+      "chickpeas",
+      "onion",
+      "garlic",
+      "cumin",
+      "vegetable stock"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "vegetable_saloona": {
+    "name": "Vegetable Saloona",
+    "category": "Vegetarian",
+    "ingredients": [
+      "potato",
+      "carrot",
+      "tomato",
+      "onion",
+      "garlic",
+      "cumin"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "okra_saloona": {
+    "name": "Okra Saloona",
+    "category": "Vegetarian",
+    "ingredients": [
+      "okra",
+      "tomato",
+      "onion",
+      "garlic",
+      "coriander"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "eggplant_saloona": {
+    "name": "Eggplant Saloona",
+    "category": "Vegetarian",
+    "ingredients": [
+      "eggplant",
+      "tomato",
+      "onion",
+      "garlic",
+      "cumin"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "vegetable_thareed": {
+    "name": "Vegetable Thareed",
+    "category": "Vegetarian",
+    "ingredients": [
+      "flatbread",
+      "potato",
+      "carrot",
+      "tomato",
+      "vegetable stock"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chickpea_qabooli": {
+    "name": "Chickpea Qabooli",
+    "category": "Vegetarian",
+    "ingredients": [
+      "rice",
+      "chickpeas",
+      "raisins",
+      "onion",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "vegetable_biryani": {
+    "name": "Vegetable Biryani",
+    "category": "Vegetarian",
+    "ingredients": [
+      "rice",
+      "carrot",
+      "peas",
+      "potato",
+      "saffron",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "saffron_rice": {
+    "name": "Saffron Rice",
+    "category": "Vegetarian",
+    "ingredients": [
+      "rice",
+      "saffron",
+      "cardamom",
+      "oil"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "date_rice": {
+    "name": "Date Rice",
+    "category": "Vegetarian",
+    "ingredients": [
+      "rice",
+      "dates",
+      "cardamom",
+      "cinnamon"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "omani_salad": {
+    "name": "Omani Salad",
+    "category": "Vegetarian",
+    "ingredients": [
+      "tomato",
+      "cucumber",
+      "onion",
+      "lemon",
+      "coriander"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "cucumber_yogurt_salad": {
+    "name": "Cucumber Yogurt Salad",
+    "category": "Vegetarian",
+    "ingredients": [
+      "cucumber",
+      "yogurt",
+      "mint",
+      "salt"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "hummus": {
+    "name": "Hummus",
+    "category": "Vegetarian",
+    "ingredients": [
+      "chickpeas",
+      "tahini",
+      "lemon",
+      "garlic"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "baba_ghanoush": {
+    "name": "Baba Ghanoush",
+    "category": "Vegetarian",
+    "ingredients": [
+      "eggplant",
+      "tahini",
+      "lemon",
+      "garlic"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "khubz_rakhal": {
+    "name": "Khubz Rakhal",
+    "category": "Vegetarian",
+    "ingredients": [
+      "flour",
+      "water",
+      "salt",
+      "oil"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "date_flatbread": {
+    "name": "Date Flatbread",
+    "category": "Vegetarian",
+    "ingredients": [
+      "flour",
+      "dates",
+      "water",
+      "oil"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "khabeesa": {
+    "name": "Khabeesa",
+    "category": "Vegetarian",
+    "ingredients": [
+      "flour",
+      "sugar",
+      "ghee",
+      "cardamom",
+      "rosewater"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "omani_halwa": {
+    "name": "Omani Halwa",
+    "category": "Vegetarian",
+    "ingredients": [
+      "cornstarch",
+      "sugar",
+      "ghee",
+      "rosewater",
+      "saffron",
+      "nuts"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "saffron_halwa": {
+    "name": "Saffron Halwa",
+    "category": "Vegetarian",
+    "ingredients": [
+      "cornstarch",
+      "sugar",
+      "ghee",
+      "saffron",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "luqaimat": {
+    "name": "Luqaimat",
+    "category": "Vegetarian",
+    "ingredients": [
+      "flour",
+      "yeast",
+      "yogurt",
+      "date syrup",
+      "oil"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "sakhana": {
+    "name": "Sakhana",
+    "category": "Vegetarian",
+    "ingredients": [
+      "dates",
+      "ghee",
+      "cardamom",
+      "cinnamon"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "sweet_vermicelli": {
+    "name": "Sweet Vermicelli",
+    "category": "Vegetarian",
+    "ingredients": [
+      "vermicelli",
+      "sugar",
+      "cardamom",
+      "ghee",
+      "saffron"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_majboos": {
+    "name": "Chicken Majboos",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "onion",
+      "tomato",
+      "dried lime",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_majboos": {
+    "name": "Lamb Majboos",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "rice",
+      "onion",
+      "tomato",
+      "dried lime",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "fish_majboos": {
+    "name": "Fish Majboos",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "fish",
+      "rice",
+      "onion",
+      "tomato",
+      "dried lime",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "shrimp_majboos": {
+    "name": "Shrimp Majboos",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "shrimp",
+      "rice",
+      "onion",
+      "tomato",
+      "dried lime",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_shuwa": {
+    "name": "Lamb Shuwa",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "garlic",
+      "cumin",
+      "coriander",
+      "vinegar",
+      "chili"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "goat_shuwa": {
+    "name": "Goat Shuwa",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "goat",
+      "garlic",
+      "cumin",
+      "coriander",
+      "vinegar",
+      "chili"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_harees": {
+    "name": "Chicken Harees",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "wheat",
+      "ghee",
+      "salt"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_harees": {
+    "name": "Lamb Harees",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "wheat",
+      "ghee",
+      "salt"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_madrouba": {
+    "name": "Chicken Madrouba",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "onion",
+      "tomato",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "fish_madrouba": {
+    "name": "Fish Madrouba",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "fish",
+      "rice",
+      "onion",
+      "tomato",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_arsiya": {
+    "name": "Chicken Arsiya",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "ghee",
+      "salt"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_arsiya": {
+    "name": "Lamb Arsiya",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "rice",
+      "ghee",
+      "salt"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_qabooli": {
+    "name": "Chicken Qabooli",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "chickpeas",
+      "raisins",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_qabooli": {
+    "name": "Lamb Qabooli",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "rice",
+      "chickpeas",
+      "raisins",
+      "cardamom"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "fish_mashuai": {
+    "name": "Fish Mashuai",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "kingfish",
+      "rice",
+      "lemon",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_mishkak": {
+    "name": "Chicken Mishkak",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "garlic",
+      "cumin",
+      "vinegar",
+      "chili"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "beef_mishkak": {
+    "name": "Beef Mishkak",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "beef",
+      "garlic",
+      "cumin",
+      "vinegar",
+      "chili"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_mishkak": {
+    "name": "Lamb Mishkak",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "garlic",
+      "cumin",
+      "vinegar",
+      "chili"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_thareed": {
+    "name": "Chicken Thareed",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "flatbread",
+      "tomato",
+      "potato",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_thareed": {
+    "name": "Lamb Thareed",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "flatbread",
+      "tomato",
+      "potato",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "chicken_saloona": {
+    "name": "Chicken Saloona",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "onion",
+      "potato",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "fish_saloona": {
+    "name": "Fish Saloona",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "fish",
+      "tomato",
+      "onion",
+      "potato",
+      "spices"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "lamb_marak": {
+    "name": "Lamb Marak",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "lamb",
+      "tomato",
+      "potato",
+      "carrot",
+      "onion"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "grilled_kingfish": {
+    "name": "Grilled Kingfish",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "kingfish",
+      "lemon",
+      "cumin",
+      "oil"
+    ],
+    "note": "Suggested Omani or Oman-style variant; not necessarily a distinct traditional dish. Check actual preparation."
+  },
+  "shrimp_curry": {
+    "name": "Omani-Style Shrimp Curry",
+    "category": "Non-Vegetarian",
+    "ingredients": [
+      "shrimp",
+      "tomato",
+      "onion",
+      "garlic",
+      "turmeric",
+      "coconut milk"
+    ],
+    "note": "Broad dish class; shrimp curry varies by region and preparation."
+  },
+  "falafel": {
+    "name": "Falafel",
+    "category": "Vegetarian",
+    "ingredients": ["chickpeas or fava beans", "herbs", "spices", "oil"],
+    "note": "Broad dish class; recipes vary by region."
+  },
+  "cucumber_salad": {
+    "name": "Cucumber Salad",
+    "category": "Vegetarian",
+    "ingredients": ["cucumber", "herbs", "lemon or vinegar", "oil"],
+    "note": "Broad dish class; recipes vary by region."
+  },
+  "machboos": {
+    "name": "Machboos",
+    "category": "Non-Vegetarian",
+    "ingredients": ["rice", "meat or fish", "onion", "tomato", "spices"],
+    "note": "Broad regional dish class; meat type and preparation vary."
+  },
+  "harees": {
+    "name": "Harees",
+    "category": "Non-Vegetarian",
+    "ingredients": ["wheat", "meat", "ghee", "salt"],
+    "note": "Broad dish class; meat and preparation vary by region."
+  },
+  "mishkak": {
+    "name": "Mishkak",
+    "category": "Non-Vegetarian",
+    "ingredients": ["meat", "spices", "garlic", "vinegar"],
+    "note": "Broad grilled meat-skewer class; meat type and marinade vary."
+  },
+  "maraq": {
+    "name": "Maraq",
+    "category": "Non-Vegetarian",
+    "ingredients": ["meat", "tomato", "onion", "spices"],
+    "note": "Broad regional stew class; ingredients vary."
+  },
+  "squid_kebab": {
+    "name": "Squid Kebab",
+    "category": "Non-Vegetarian",
+    "ingredients": ["squid", "oil", "spices"],
+    "note": "Broad seafood kebab class."
+  },
+  "chicken_biryani": {
+    "name": "Chicken Biryani",
+    "category": "Non-Vegetarian",
+    "ingredients": ["chicken", "rice", "onion", "spices"],
+    "note": "Broad dish class; recipes vary by region."
+  },
+  "grilled_fish": {
+    "name": "Grilled Fish",
+    "category": "Non-Vegetarian",
+    "ingredients": ["fish", "lemon", "oil", "spices"],
+    "note": "Broad dish class; fish species and seasoning vary."
+  },
+  "chicken_curry": {
+    "name": "Chicken Curry",
+    "category": "Non-Vegetarian",
+    "ingredients": ["chicken", "tomato", "onion", "spices"],
+    "note": "Broad dish class; curry styles vary by region."
+  },
+  "fish_curry": {
+    "name": "Fish Curry",
+    "category": "Non-Vegetarian",
+    "ingredients": ["fish", "tomato", "spices"],
+    "note": "Broad dish class; fish species and curry styles vary."
+  },
+  "fish_and_rice": {
+    "name": "Fish and Rice",
+    "category": "Non-Vegetarian",
+    "ingredients": ["fish", "rice", "spices"],
+    "note": "Broad dish class; fish species and preparation vary."
+  }
+}

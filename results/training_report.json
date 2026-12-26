@@ -1,0 +1,426 @@
+{
+  "model": "CLIP ViT-B-16 (OpenAI pretrained) with a trained linear classifier; class weighting selected on validation data",
+  "evaluation": "per-class deterministic train/validation/test split; validation selected class weighting and epoch count; test data was not used for model selection",
+  "seed": 42,
+  "max_epochs": 100,
+  "selected_epochs": 32,
+  "selected_class_weighting": "none",
+  "validation_candidates": {
+    "none": {
+      "accuracy_percent": 85.15,
+      "macro_accuracy_percent": 85.14,
+      "selected_epoch": 32
+    },
+    "sqrt_inverse": {
+      "accuracy_percent": 85.15,
+      "macro_accuracy_percent": 87.21,
+      "selected_epoch": 72
+    },
+    "inverse": {
+      "accuracy_percent": 81.19,
+      "macro_accuracy_percent": 84.89,
+      "selected_epoch": 7
+    }
+  },
+  "dataset_source": "dataset_macro",
+  "additional_training_data": null,
+  "curation": {
+    "minimum_images_per_class": 15,
+    "input_class_count": 73,
+    "retained_class_count": 20,
+    "input_image_count": 1562,
+    "retained_image_count": 990,
+    "manually_excluded_image_count": 4
+  },
+  "class_count": 20,
+  "classes": [
+    "fish_majboos",
+    "mahmas_laham",
+    "marqat_dijaj_narjeel",
+    "omani_harees",
+    "omani_madrouba",
+    "omani_majboos",
+    "omani_mashuai",
+    "omani_mishkak",
+    "omani_sayadiya",
+    "omani_shuwa",
+    "ajar_eggplant",
+    "albessisa_coconut",
+    "asida_bi_dibs",
+    "dates",
+    "marqat_al_dal",
+    "omani_halwa",
+    "omani_kahwa",
+    "omani_luqaimat",
+    "omani_ragag_bread",
+    "vegetable_biryani"
+  ],
+  "class_categories": {
+    "fish_majboos": "Non-Vegetarian",
+    "mahmas_laham": "Non-Vegetarian",
+    "marqat_dijaj_narjeel": "Non-Vegetarian",
+    "omani_harees": "Non-Vegetarian",
+    "omani_madrouba": "Non-Vegetarian",
+    "omani_majboos": "Non-Vegetarian",
+    "omani_mashuai": "Non-Vegetarian",
+    "omani_mishkak": "Non-Vegetarian",
+    "omani_sayadiya": "Non-Vegetarian",
+    "omani_shuwa": "Non-Vegetarian",
+    "ajar_eggplant": "Vegetarian",
+    "albessisa_coconut": "Vegetarian",
+    "asida_bi_dibs": "Vegetarian",
+    "dates": "Vegetarian",
+    "marqat_al_dal": "Vegetarian",
+    "omani_halwa": "Vegetarian",
+    "omani_kahwa": "Vegetarian",
+    "omani_luqaimat": "Vegetarian",
+    "omani_ragag_bread": "Vegetarian",
+    "vegetable_biryani": "Vegetarian"
+  },
+  "image_counts": {
+    "fish_majboos": {
+      "total": 18,
+      "raw_total": 18,
+      "duplicate_images_excluded": 0,
+      "train": 12,
+      "validation": 2,
+      "test": 4
+    },
+    "mahmas_laham": {
+      "total": 23,
+      "raw_total": 23,
+      "duplicate_images_excluded": 0,
+      "train": 16,
+      "validation": 2,
+      "test": 5
+    },
+    "marqat_dijaj_narjeel": {
+      "total": 16,
+      "raw_total": 16,
+      "duplicate_images_excluded": 0,
+      "train": 11,
+      "validation": 2,
+      "test": 3
+    },
+    "omani_harees": {
+      "total": 88,
+      "raw_total": 88,
+      "duplicate_images_excluded": 0,
+      "train": 61,
+      "validation": 9,
+      "test": 18
+    },
+    "omani_madrouba": {
+      "total": 79,
+      "raw_total": 79,
+      "duplicate_images_excluded": 0,
+      "train": 55,
+      "validation": 8,
+      "test": 16
+    },
+    "omani_majboos": {
+      "total": 75,
+      "raw_total": 75,
+      "duplicate_images_excluded": 0,
+      "train": 52,
+      "validation": 8,
+      "test": 15
+    },
+    "omani_mashuai": {
+      "total": 79,
+      "raw_total": 79,
+      "duplicate_images_excluded": 0,
+      "train": 55,
+      "validation": 8,
+      "test": 16
+    },
+    "omani_mishkak": {
+      "total": 92,
+      "raw_total": 92,
+      "duplicate_images_excluded": 0,
+      "train": 65,
+      "validation": 9,
+      "test": 18
+    },
+    "omani_sayadiya": {
+      "total": 24,
+      "raw_total": 24,
+      "duplicate_images_excluded": 0,
+      "train": 17,
+      "validation": 2,
+      "test": 5
+    },
+    "omani_shuwa": {
+      "total": 99,
+      "raw_total": 99,
+      "duplicate_images_excluded": 0,
+      "train": 69,
+      "validation": 10,
+      "test": 20
+    },
+    "ajar_eggplant": {
+      "total": 23,
+      "raw_total": 23,
+      "duplicate_images_excluded": 0,
+      "train": 16,
+      "validation": 2,
+      "test": 5
+    },
+    "albessisa_coconut": {
+      "total": 21,
+      "raw_total": 21,
+      "duplicate_images_excluded": 0,
+      "train": 15,
+      "validation": 2,
+      "test": 4
+    },
+    "asida_bi_dibs": {
+      "total": 15,
+      "raw_total": 15,
+      "duplicate_images_excluded": 0,
+      "train": 10,
+      "validation": 2,
+      "test": 3
+    },
+    "dates": {
+      "total": 24,
+      "raw_total": 24,
+      "duplicate_images_excluded": 0,
+      "train": 17,
+      "validation": 2,
+      "test": 5
+    },
+    "marqat_al_dal": {
+      "total": 15,
+      "raw_total": 15,
+      "duplicate_images_excluded": 0,
+      "train": 10,
+      "validation": 2,
+      "test": 3
+    },
+    "omani_halwa": {
+      "total": 96,
+      "raw_total": 96,
+      "duplicate_images_excluded": 0,
+      "train": 67,
+      "validation": 10,
+      "test": 19
+    },
+    "omani_kahwa": {
+      "total": 19,
+      "raw_total": 19,
+      "duplicate_images_excluded": 0,
+      "train": 13,
+      "validation": 2,
+      "test": 4
+    },
+    "omani_luqaimat": {
+      "total": 91,
+      "raw_total": 91,
+      "duplicate_images_excluded": 0,
+      "train": 64,
+      "validation": 9,
+      "test": 18
+    },
+    "omani_ragag_bread": {
+      "total": 77,
+      "raw_total": 77,
+      "duplicate_images_excluded": 0,
+      "train": 54,
+      "validation": 8,
+      "test": 15
+    },
+    "vegetable_biryani": {
+      "total": 16,
+      "raw_total": 16,
+      "duplicate_images_excluded": 0,
+      "train": 11,
+      "validation": 2,
+      "test": 3
+    }
+  },
+  "input_image_count": 990,
+  "duplicate_images_excluded": 0,
+  "combination_cleanup": {
+    "raw_image_count": 1625,
+    "usable_image_count": 1562,
+    "duplicate_images_removed": 63,
+    "corrupt_images_removed": 0,
+    "class_matching": "Exact folder names within the same veg/non_veg category only."
+  },
+  "validation_sample_count": 101,
+  "validation_class_count": 20,
+  "validation_accuracy_percent": 85.15,
+  "validation_macro_accuracy_percent": 85.14,
+  "per_class_validation": {
+    "fish_majboos": {
+      "correct": 2,
+      "total": 2
+    },
+    "mahmas_laham": {
+      "correct": 1,
+      "total": 2
+    },
+    "marqat_dijaj_narjeel": {
+      "correct": 2,
+      "total": 2
+    },
+    "omani_harees": {
+      "correct": 8,
+      "total": 9
+    },
+    "omani_madrouba": {
+      "correct": 3,
+      "total": 8
+    },
+    "omani_majboos": {
+      "correct": 7,
+      "total": 8
+    },
+    "omani_mashuai": {
+      "correct": 5,
+      "total": 8
+    },
+    "omani_mishkak": {
+      "correct": 8,
+      "total": 9
+    },
+    "omani_sayadiya": {
+      "correct": 1,
+      "total": 2
+    },
+    "omani_shuwa": {
+      "correct": 10,
+      "total": 10
+    },
+    "ajar_eggplant": {
+      "correct": 2,
+      "total": 2
+    },
+    "albessisa_coconut": {
+      "correct": 1,
+      "total": 2
+    },
+    "asida_bi_dibs": {
+      "correct": 2,
+      "total": 2
+    },
+    "dates": {
+      "correct": 2,
+      "total": 2
+    },
+    "marqat_al_dal": {
+      "correct": 2,
+      "total": 2
+    },
+    "omani_halwa": {
+      "correct": 10,
+      "total": 10
+    },
+    "omani_kahwa": {
+      "correct": 2,
+      "total": 2
+    },
+    "omani_luqaimat": {
+      "correct": 9,
+      "total": 9
+    },
+    "omani_ragag_bread": {
+      "correct": 7,
+      "total": 8
+    },
+    "vegetable_biryani": {
+      "correct": 2,
+      "total": 2
+    }
+  },
+  "test_sample_count": 199,
+  "test_class_count": 20,
+  "test_accuracy": 0.7989949584007263,
+  "test_accuracy_percent": 79.9,
+  "test_macro_accuracy": 0.757953216374269,
+  "test_macro_accuracy_percent": 75.8,
+  "per_class_test": {
+    "fish_majboos": {
+      "correct": 2,
+      "total": 4
+    },
+    "mahmas_laham": {
+      "correct": 3,
+      "total": 5
+    },
+    "marqat_dijaj_narjeel": {
+      "correct": 2,
+      "total": 3
+    },
+    "omani_harees": {
+      "correct": 12,
+      "total": 18
+    },
+    "omani_madrouba": {
+      "correct": 11,
+      "total": 16
+    },
+    "omani_majboos": {
+      "correct": 13,
+      "total": 15
+    },
+    "omani_mashuai": {
+      "correct": 13,
+      "total": 16
+    },
+    "omani_mishkak": {
+      "correct": 16,
+      "total": 18
+    },
+    "omani_sayadiya": {
+      "correct": 4,
+      "total": 5
+    },
+    "omani_shuwa": {
+      "correct": 16,
+      "total": 20
+    },
+    "ajar_eggplant": {
+      "correct": 4,
+      "total": 5
+    },
+    "albessisa_coconut": {
+      "correct": 2,
+      "total": 4
+    },
+    "asida_bi_dibs": {
+      "correct": 3,
+      "total": 3
+    },
+    "dates": {
+      "correct": 5,
+      "total": 5
+    },
+    "marqat_al_dal": {
+      "correct": 1,
+      "total": 3
+    },
+    "omani_halwa": {
+      "correct": 14,
+      "total": 19
+    },
+    "omani_kahwa": {
+      "correct": 2,
+      "total": 4
+    },
+    "omani_luqaimat": {
+      "correct": 18,
+      "total": 18
+    },
+    "omani_ragag_bread": {
+      "correct": 15,
+      "total": 15
+    },
+    "vegetable_biryani": {
+      "correct": 3,
+      "total": 3
+    }
+  },
+  "warning": "The test set was held out from weighting and epoch selection but comes from the same supplied sources, not an independent external dataset. Results may not generalize to real-world photos; no accuracy target is guaranteed."
+}

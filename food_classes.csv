@@ -1,0 +1,63 @@
+folder_name,dish_name,category,typical_ingredients
+vegetable_majboos,Vegetable Majboos,Vegetarian,rice; carrot; peas; onion; tomato; dried lime; cardamom
+chickpea_majboos,Chickpea Majboos,Vegetarian,rice; chickpeas; onion; tomato; cardamom; dried lime
+mushroom_majboos,Mushroom Majboos,Vegetarian,rice; mushrooms; onion; cardamom; dried lime
+lentil_soup,Lentil Soup,Vegetarian,red lentils; onion; garlic; cumin; lemon
+chickpea_soup,Chickpea Soup,Vegetarian,chickpeas; onion; garlic; cumin; vegetable stock
+vegetable_saloona,Vegetable Saloona,Vegetarian,potato; carrot; tomato; onion; garlic; cumin
+okra_saloona,Okra Saloona,Vegetarian,okra; tomato; onion; garlic; coriander
+eggplant_saloona,Eggplant Saloona,Vegetarian,eggplant; tomato; onion; garlic; cumin
+vegetable_thareed,Vegetable Thareed,Vegetarian,flatbread; potato; carrot; tomato; vegetable stock
+chickpea_qabooli,Chickpea Qabooli,Vegetarian,rice; chickpeas; raisins; onion; cardamom
+vegetable_biryani,Vegetable Biryani,Vegetarian,rice; carrot; peas; potato; saffron; spices
+saffron_rice,Saffron Rice,Vegetarian,rice; saffron; cardamom; oil
+date_rice,Date Rice,Vegetarian,rice; dates; cardamom; cinnamon
+omani_salad,Omani Salad,Vegetarian,tomato; cucumber; onion; lemon; coriander
+cucumber_yogurt_salad,Cucumber Yogurt Salad,Vegetarian,cucumber; yogurt; mint; salt
+hummus,Hummus,Vegetarian,chickpeas; tahini; lemon; garlic
+baba_ghanoush,Baba Ghanoush,Vegetarian,eggplant; tahini; lemon; garlic
+khubz_rakhal,Khubz Rakhal,Vegetarian,flour; water; salt; oil
+date_flatbread,Date Flatbread,Vegetarian,flour; dates; water; oil
+khabeesa,Khabeesa,Vegetarian,flour; sugar; ghee; cardamom; rosewater
+omani_halwa,Omani Halwa,Vegetarian,cornstarch; sugar; ghee; rosewater; saffron; nuts
+saffron_halwa,Saffron Halwa,Vegetarian,cornstarch; sugar; ghee; saffron; cardamom
+luqaimat,Luqaimat,Vegetarian,flour; yeast; yogurt; date syrup; oil
+sakhana,Sakhana,Vegetarian,dates; ghee; cardamom; cinnamon
+sweet_vermicelli,Sweet Vermicelli,Vegetarian,vermicelli; sugar; cardamom; ghee; saffron
+chicken_majboos,Chicken Majboos,Non-Vegetarian,chicken; rice; onion; tomato; dried lime; cardamom
+lamb_majboos,Lamb Majboos,Non-Vegetarian,lamb; rice; onion; tomato; dried lime; cardamom
+fish_majboos,Fish Majboos,Non-Vegetarian,fish; rice; onion; tomato; dried lime; cardamom
+shrimp_majboos,Shrimp Majboos,Non-Vegetarian,shrimp; rice; onion; tomato; dried lime; cardamom
+lamb_shuwa,Lamb Shuwa,Non-Vegetarian,lamb; garlic; cumin; coriander; vinegar; chili
+goat_shuwa,Goat Shuwa,Non-Vegetarian,goat; garlic; cumin; coriander; vinegar; chili
+chicken_harees,Chicken Harees,Non-Vegetarian,chicken; wheat; ghee; salt
+lamb_harees,Lamb Harees,Non-Vegetarian,lamb; wheat; ghee; salt
+chicken_madrouba,Chicken Madrouba,Non-Vegetarian,chicken; rice; onion; tomato; spices
+fish_madrouba,Fish Madrouba,Non-Vegetarian,fish; rice; onion; tomato; spices
+chicken_arsiya,Chicken Arsiya,Non-Vegetarian,chicken; rice; ghee; salt
+lamb_arsiya,Lamb Arsiya,Non-Vegetarian,lamb; rice; ghee; salt
+chicken_qabooli,Chicken Qabooli,Non-Vegetarian,chicken; rice; chickpeas; raisins; cardamom
+lamb_qabooli,Lamb Qabooli,Non-Vegetarian,lamb; rice; chickpeas; raisins; cardamom
+fish_mashuai,Fish Mashuai,Non-Vegetarian,kingfish; rice; lemon; spices
+chicken_mishkak,Chicken Mishkak,Non-Vegetarian,chicken; garlic; cumin; vinegar; chili
+beef_mishkak,Beef Mishkak,Non-Vegetarian,beef; garlic; cumin; vinegar; chili
+lamb_mishkak,Lamb Mishkak,Non-Vegetarian,lamb; garlic; cumin; vinegar; chili
+chicken_thareed,Chicken Thareed,Non-Vegetarian,chicken; flatbread; tomato; potato; spices
+lamb_thareed,Lamb Thareed,Non-Vegetarian,lamb; flatbread; tomato; potato; spices
+chicken_saloona,Chicken Saloona,Non-Vegetarian,chicken; tomato; onion; potato; spices
+fish_saloona,Fish Saloona,Non-Vegetarian,fish; tomato; onion; potato; spices
+lamb_marak,Lamb Marak,Non-Vegetarian,lamb; tomato; potato; carrot; onion
+grilled_kingfish,Grilled Kingfish,Non-Vegetarian,kingfish; lemon; cumin; oil
+shrimp_curry,Omani-Style Shrimp Curry,Non-Vegetarian,shrimp; tomato; onion; garlic; turmeric; coconut milk
+falafel,Falafel,Vegetarian,chickpeas or fava beans; herbs; spices; oil
+cucumber_salad,Cucumber Salad,Vegetarian,cucumber; herbs; lemon or vinegar; oil
+machboos,Machboos,Non-Vegetarian,rice; meat or fish; onion; tomato; spices
+harees,Harees,Non-Vegetarian,wheat; meat; ghee; salt
+mishkak,Mishkak,Non-Vegetarian,meat; spices; garlic; vinegar
+maraq,Maraq,Non-Vegetarian,meat; tomato; onion; spices
+squid_kebab,Squid Kebab,Non-Vegetarian,squid; oil; spices
+chicken_biryani,Chicken Biryani,Non-Vegetarian,chicken; rice; onion; spices
+grilled_fish,Grilled Fish,Non-Vegetarian,fish; lemon; oil; spices
+chicken_curry,Chicken Curry,Non-Vegetarian,chicken; tomato; onion; spices
+fish_curry,Fish Curry,Non-Vegetarian,fish; tomato; spices
+fish_and_rice,Fish and Rice,Non-Vegetarian,fish; rice; spices
